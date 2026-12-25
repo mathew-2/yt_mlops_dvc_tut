@@ -14,3 +14,7 @@
 12. then do again "dvc commit","dvc push"(for tracking of data)
 13. then add-commit-push v2 of the data-id and code
 14. repeat step 11-13 for v3 of code
+
+git log --oneline
+git checkout <hash> - git checkout main/master
+dvc pull
