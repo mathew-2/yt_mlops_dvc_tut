@@ -10,3 +10,7 @@
 8. the we do again "dvc add data/" then we do "git add .gitignore data.dvc" to track the id in dvc
 9. then do "dvc commit" and then do "dvc push"
 10. then do do git add commit to push the latest version
+11. make changes again in the code.py and check with "dvc status"
+12. then do again "dvc commit","dvc push"(for tracking of data)
+13. then add-commit-push v2 of the data-id and code
+14. repeat step 11-13 for v3 of code

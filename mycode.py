@@ -12,7 +12,8 @@ df = pd.DataFrame(data1)
 new_row_loc = {"name" : "GF1" ,"age":20,"place":"City1"}
 df.loc[len(df.index)] = new_row_loc
 
-
+new_row_loc2 = {"name" : "GF2" ,"age":30,"place":"City2"}
+df.loc[len(df.index)] = new_row_loc2
 
 data_dir = "data"
 os.makedirs(data_dir,exist_ok=True)
