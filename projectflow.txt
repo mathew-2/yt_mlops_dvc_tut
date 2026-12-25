@@ -1,3 +1,12 @@
 1. create git repo and clone
 2. create code.py and saves a csv file to data folder(will update the data accordingly)
 3. do an initial commit and push before initializing dvc
+4. initialize dvc "dvc init"
+5. make directory s3 folder "mkdir S3"
+6. add remote directory "dvc remote add -d remote S3"
+7. add tracking for data folder "dvc add data/"
+    - this will ask to do  "git rm -r --cached 'data'"  "git commit -m "stop tracking data"
+    - (this will stop tracking of that data folder so dvc starts tracking)
+8. the we do again "dvc add data/" then we do "git add .gitignore data.dvc" to track the id in dvc
+9. then do "dvc commit" and then do "dvc push"
+10. then do do git add commit to push the latest version
